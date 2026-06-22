@@ -88,7 +88,7 @@ jobs:
     timeout-minutes: 30
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       # Report-only: the CVEs in this image live in the upstream Fedora /
       # Universal Blue base we rebase onto, not in packages this repo pins,
@@ -120,7 +120,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       # IaC scan over our own files. Reports but does not fail —
       # third-party rule disagreements should not block our pipeline.
@@ -148,7 +148,7 @@ jobs:
     timeout-minutes: 30
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Install podman
         run: |
