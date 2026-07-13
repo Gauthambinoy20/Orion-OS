@@ -114,7 +114,7 @@ jobs:
       # PRs push=false, so the action builds only and never signs.
       - name: Build image
         id: build
-        uses: blue-build/github-action@v1.11
+        uses: blue-build/github-action@v1.12
         with:
           recipe: recipe.yml
           cosign_private_key: ${{ secrets.COSIGN_PRIVATE_KEY }}
